@@ -1,0 +1,8 @@
+site_name: Login System Docs
+
+nav:
+  - Home: index.md
+  - API Reference: api.md
+  - Architecture: architecture.md
+  - Quick Start Guide: quickstart.md
+  - Troubleshooting: troubleshooting.md
